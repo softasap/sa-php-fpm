@@ -19,3 +19,4 @@ auto-patch.sh
 .opencode/
 CONVENTIONS.md
 FIX_PLAN.md
+.python-version
